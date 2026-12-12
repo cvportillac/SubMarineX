@@ -60,3 +60,19 @@ rsconnect/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# SubMarineX: heavy data and results stay outside Git (master copy on Patagón)
+03_Data/01_Thetao/
+03_Data/02_InSitu_CORA/
+03_Data/05_EN4/
+05_Results/02_Validation/01_Profiles/
+05_Results/02_Validation/02_Matchups/
+05_Results/03_Detection/
+_to_delete/
+06_Logs/
+~$*
+Rplots.pdf
+03_Data/06_Bathymetry/
+
+# App: data/ is filled by deploy_SubMarineX.R from the repository files
+06_App/SubMarineX/data/

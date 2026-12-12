@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123647"/><stop offset="0.32" stop-color="#0D2230"/><stop offset="1" stop-color="#070C10"/></linearGradient>
+  <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC866"/><stop offset="0.45" stop-color="#FF6900"/><stop offset="1" stop-color="#B3121B"/></linearGradient>
+  <linearGradient id="cold" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C7ECF2"/><stop offset="0.45" stop-color="#3D8BFD"/><stop offset="1" stop-color="#1F3D9E"/></linearGradient>
+  <linearGradient id="xfill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="0.49" stop-color="#E8553E"/><stop offset="0.51" stop-color="#3D8BFD"/><stop offset="1" stop-color="#5BC8F5"/></linearGradient>
+  <linearGradient id="mhw" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="150">
+    <stop offset="0" stop-color="#FFC866"/><stop offset="0.26" stop-color="#FFC866"/><stop offset="0.26" stop-color="#FF6900"/>
+    <stop offset="0.52" stop-color="#FF6900"/><stop offset="0.52" stop-color="#C21414"/><stop offset="0.76" stop-color="#C21414"/>
+    <stop offset="0.76" stop-color="#5E0B0B"/><stop offset="1" stop-color="#5E0B0B"/></linearGradient>
+  <linearGradient id="mcs" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="440">
+    <stop offset="0" stop-color="#C7ECF2"/><stop offset="0.27" stop-color="#C7ECF2"/><stop offset="0.27" stop-color="#85B7CC"/>
+    <stop offset="0.54" stop-color="#85B7CC"/><stop offset="0.54" stop-color="#4A7AC8"/><stop offset="0.8" stop-color="#4A7AC8"/>
+    <stop offset="0.8" stop-color="#2B3F9E"/><stop offset="1" stop-color="#2B3F9E"/></linearGradient>
+  <clipPath id="card"><rect x="16" y="16" width="480" height="480" rx="108"/></clipPath>
+  <clipPath id="sea"><path d="M16 150 L40 150 C 104 118, 168 118, 232 150 S 360 182, 472 144 L 496 144 L 496 496 L 16 496 Z"/></clipPath>
+</defs>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg)"/>
+  <g clip-path="url(#card)"><g clip-path="url(#sea)">
+    <rect x="16" y="140" width="480" height="356" fill="#0A1A24" opacity="0.55"/>
+    <g stroke="#1FB5C9" stroke-width="3" opacity="0.25" stroke-dasharray="2 12" stroke-linecap="round">
+      <line x1="40" y1="372" x2="472" y2="372"/><line x1="40" y1="432" x2="472" y2="432"/>
+    </g>
+    <path d="M52,300 L52,298.2 L57,300.0 L62,300.0 L67,297.8 L72,291.9 L77,292.8 L82,300.0 L87,300.0 L92,300.0 L97,300.0 L102,298.8 L107,286.3 L112,257.6 L117,252.0 L122,248.4 L127,250.9 L132,239.1 L137,226.8 L142,217.2 L147,205.9 L152,196.8 L157,182.7 L162,173.3 L167,156.8 L172,152.2 L177,151.8 L182,148.2 L187,167.8 L192,179.7 L197,199.0 L202,206.1 L207,215.8 L212,229.9 L217,245.0 L222,263.3 L227,275.1 L232,279.5 L237,279.5 L242,282.8 L247,297.4 L252,293.4 L257,298.2 L262,300.0 L267,293.6 L272,298.5 L277,300.0 L282,299.5 L287,300.0 L292,300.0 L297,300.0 L302,300.0 L307,300.0 L312,300.0 L317,300.0 L322,300.0 L327,300.0 L332,300.0 L337,300.0 L342,300.0 L347,300.0 L352,300.0 L357,300.0 L362,300.0 L367,300.0 L372,300.0 L377,300.0 L382,300.0 L387,300.0 L392,300.0 L397,300.0 L402,300.0 L407,300.0 L412,300.0 L417,300.0 L422,300.0 L427,295.6 L432,287.1 L437,297.0 L442,300.0 L447,300.0 L452,300.0 L457,300.0 L457,300 Z" fill="url(#mhw)"/>
+    <path d="M52,300 L52,300.0 L57,302.3 L62,300.0 L67,300.0 L72,300.0 L77,300.0 L82,302.5 L87,304.3 L92,309.1 L97,305.0 L102,300.0 L107,300.0 L112,300.0 L117,300.0 L122,300.0 L127,300.0 L132,300.0 L137,300.0 L142,300.0 L147,300.0 L152,300.0 L157,300.0 L162,300.0 L167,300.0 L172,300.0 L177,300.0 L182,300.0 L187,300.0 L192,300.0 L197,300.0 L202,300.0 L207,300.0 L212,300.0 L217,300.0 L222,300.0 L227,300.0 L232,300.0 L237,300.0 L242,300.0 L247,300.0 L252,300.0 L257,300.0 L262,303.1 L267,300.0 L272,300.0 L277,311.9 L282,300.0 L287,304.7 L292,312.4 L297,315.9 L302,331.0 L307,341.6 L312,343.4 L317,364.9 L322,383.0 L327,401.1 L332,420.1 L337,427.7 L342,432.0 L347,424.6 L352,431.1 L357,424.2 L362,416.9 L367,401.8 L372,388.8 L377,378.3 L382,379.5 L387,353.8 L392,338.5 L397,341.5 L402,355.6 L407,359.9 L412,339.2 L417,311.2 L422,306.5 L427,300.0 L432,300.0 L437,300.0 L442,305.3 L447,304.7 L452,304.9 L457,306.4 L457,300 Z" fill="url(#mcs)"/>
+    <line x1="40" y1="300" x2="472" y2="300" stroke="#2ECC71" stroke-width="5" stroke-dasharray="14 9" stroke-linecap="round" opacity="0.9"/>
+    <polyline points="52,298.2 57,302.3 62,300.0 67,297.8 72,291.9 77,292.8 82,302.5 87,304.3 92,309.1 97,305.0 102,298.8 107,286.3 112,257.6 117,252.0 122,248.4 127,250.9 132,239.1 137,226.8 142,217.2 147,205.9 152,196.8 157,182.7 162,173.3 167,156.8 172,152.2 177,151.8 182,148.2 187,167.8 192,179.7 197,199.0 202,206.1 207,215.8 212,229.9 217,245.0 222,263.3 227,275.1 232,279.5 237,279.5 242,282.8 247,297.4 252,293.4 257,298.2 262,303.1 267,293.6 272,298.5 277,311.9 282,299.5 287,304.7 292,312.4 297,315.9 302,331.0 307,341.6 312,343.4 317,364.9 322,383.0 327,401.1 332,420.1 337,427.7 342,432.0 347,424.6 352,431.1 357,424.2 362,416.9 367,401.8 372,388.8 377,378.3 382,379.5 387,353.8 392,338.5 397,341.5 402,355.6 407,359.9 412,339.2 417,311.2 422,306.5 427,295.6 432,287.1 437,297.0 442,305.3 447,304.7 452,304.9 457,306.4" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g></g>
+  <path d="M40 150 C 104 118, 168 118, 232 150 S 360 182, 472 144" fill="none" stroke="#E6EDF0" stroke-width="12" stroke-linecap="round"/>
+</svg>
