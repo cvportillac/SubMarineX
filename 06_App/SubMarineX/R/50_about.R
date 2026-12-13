@@ -88,9 +88,13 @@ dev_block <- tags$div(class = "smx-dev",
            tags$p(class = "smx-hint", tags$sup("*"), " Developer and corresponding author: ", tags$a(href = paste0("mailto:", DEV$email), DEV$email))))
 
 about_panel <- tags$div(class = "smx-about",
-  tags$img(src = "submarinex_logo_dark.svg", alt = "SubMarineX: 4D Marine Heatwaves and Cold Spells", style = "width:min(680px,100%);margin:6px 0 18px;"),
-  tags$p("Marine heatwaves (MHW) and marine cold spells (MCS) detected at each of the 36 levels of the GLORYS12V1 reanalysis (thetao, 1/12°, ",
-         "0.5–1062 m, daily, 1993–2022) in the exclusive economic zones of Colombia, Ecuador, Peru and Chile."),
+  tags$img(src = "submarinex_logo_dark.svg", alt = "SubMarineX: Subsurface Marine Extremes Explorer", style = "width:min(680px,100%);margin:6px 0 18px;"),
+  tags$p(tags$b("SubMarineX (Subsurface Marine Extremes Explorer)"), " is an interactive viewer of the results of ",
+         tags$i("Beneath the surface: marine heatwaves and cold spells in the upper 1000 m of the Southeast Pacific exclusive economic zones"), ". ",
+         "It displays precomputed GLORYS12V1 results (thetao, 1/12°, daily, 36 levels, 0–1062 m, 1993–2022) for the exclusive economic zones ",
+         "of Colombia, Ecuador, Peru and Chile; it does not detect events from new data. To apply the workflow elsewhere, see the ",
+         tags$a(href = REPO_URL, target = "_blank", "GitHub repository"), " and ",
+         tags$a(href = "https://github.com/robwschlegel/heatwave3", target = "_blank", "heatwave3"), "."),
   tags$h4("Tabs"),
   tags$ul(
     tags$li(tags$b("Validation"), " — consistency of GLORYS12V1 anomalies with 45,789 Argo and CTD profiles (EasyCORA)."),

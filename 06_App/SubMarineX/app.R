@@ -1,5 +1,5 @@
 # =============================================================================
-# SubMarineX: 4D Marine Heatwaves and Cold Spells
+# SubMarineX: Subsurface Marine Extremes Explorer
 # Interactive companion of the article «Beneath the surface: marine heatwaves and cold spells in the upper 1000 m of the
 # Southeast Pacific exclusive economic zones» (GLORYS12V1 thetao, 1/12°, 36 levels 0.5-1062 m, 1993-2022).
 #
@@ -24,7 +24,8 @@ body, .bslib-page-navbar { background:", BG, " !important; color:", INK, "; }
 .smx-x { background:linear-gradient(135deg,#FFC866 0%,#FF6900 30%,#E8553E 49.5%,#3D8BFD 50.5%,#5BC8F5 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
 .smx-brand small { font-weight:400; color:", MUTED, "; margin-left:14px; font-size:.95rem; }
 .navbar { min-height:78px; } .navbar-nav { flex-wrap:nowrap; }
-@media (max-width:1780px) { .smx-sub { display:none; } }
+@media (max-width:1780px) { .smx-sub-reg { display:none; } }
+@media (max-width:1400px) { .smx-sub { display:none; } }
 @media (max-width:1400px) { .navbar .nav-link { font-size:.92rem; padding-left:.55rem !important; padding-right:.55rem !important; } }
 .bslib-sidebar-layout { border:none !important; background:", BG, " !important; }
 .bslib-sidebar-layout > .sidebar { background:", PANEL, " !important; border-right:1px solid ", LINE, " !important; color:", INK, "; }
@@ -109,8 +110,8 @@ table.dataTable td { border-top:1px solid ", LINE, " !important; }
 ")
 
 ui <- page_navbar(
-  title = tags$span(class = "smx-brand", tags$img(src = "submarinex_icon.svg", alt = ""), HTML("SubMarine<span class='smx-x'>X</span>"), tags$small(class = "smx-sub", "4D Marine Heatwaves and Cold Spells")),
-  window_title = "SubMarineX · 4D Marine Heatwaves and Cold Spells",
+  title = tags$span(class = "smx-brand", tags$img(src = "submarinex_icon.svg", alt = ""), HTML("SubMarine<span class='smx-x'>X</span>"), tags$small(class = "smx-sub", "Subsurface Marine Extremes Explorer", tags$span(class = "smx-sub-reg", " · Southeast Pacific EEZs, 1993–2022"))),
+  window_title = "SubMarineX · Subsurface Marine Extremes Explorer",
   theme = bs_theme(version = 5, primary = ACCENT, bg = BG, fg = INK, "navbar-bg" = BG, font_scale = 1.12,
                    base_font = font_collection("Inter", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif")),
   fillable = FALSE, id = "main",

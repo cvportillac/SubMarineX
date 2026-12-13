@@ -1,8 +1,8 @@
 # =============================================================================
-# SubMarineX · publish the app on shinyapps.io  ->  https://cvportillac10.shinyapps.io/submarinex/
+# SubMarineX · publish the app on shinyapps.io  ->  https://cvportillac.shinyapps.io/submarinex/
 #
 # Once per R session, with your credentials (never store the token or the secret in this file or in the repository):
-#   rsconnect::setAccountInfo(name = "cvportillac10", token = "...", secret = "...")
+#   rsconnect::setAccountInfo(name = "cvportillac", token = "...", secret = "...")
 # Then, from the repository root:
 #   source("06_App/SubMarineX/deploy_SubMarineX.R")
 #
@@ -12,7 +12,7 @@
 ROOT <- normalizePath(Sys.getenv("SMX_ROOT", "."))
 APP  <- file.path(ROOT, "06_App/SubMarineX")
 if (!file.exists(file.path(APP, "app.R"))) stop("Run this script from the repository root (or set SMX_ROOT).", call. = FALSE)
-APP_NAME <- "submarinex"; ACCOUNT <- "cvportillac10"
+APP_NAME <- "submarinex"; ACCOUNT <- "cvportillac"
 
 files <- file.path(ROOT, c(
   "03_Data/03_EEZ/eez_southeast_pacific.gpkg",

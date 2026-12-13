@@ -7,6 +7,7 @@
 suppressPackageStartupMessages({
   library(shiny); library(bslib); library(data.table); library(leaflet); library(plotly)
   library(ggplot2); library(patchwork); library(ncdf4)
+  loadNamespace("R.utils")  # needed by data.table::fread() to read .csv.gz (not detected automatically by rsconnect)
 })
 for (p in c("sf", "terra", "DT")) if (!requireNamespace(p, quietly = TRUE)) stop("Install the package ", p, call. = FALSE)
 sf::sf_use_s2(FALSE)
