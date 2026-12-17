@@ -76,3 +76,6 @@ Rplots.pdf
 
 # App: data/ is filled by deploy_SubMarineX.R from the repository files
 06_App/SubMarineX/data/
+
+# GDAL side files
+*.aux.json

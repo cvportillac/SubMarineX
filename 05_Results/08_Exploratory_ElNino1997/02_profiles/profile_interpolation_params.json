@@ -1,0 +1,111 @@
+{
+  "year": 1997,
+  "levels": 36,
+  "measured_levels_m": [0.5, 47.4, 186.1, 1062.4],
+  "test_levels": 32,
+  "kriging_distance": "log10(depth)",
+  "profiles": {
+    "coastal": {
+      "lon": -78.417,
+      "lat": 2.833,
+      "dist_to_land_km": 29.3
+    },
+    "ocean": {
+      "lon": -84.583,
+      "lat": 2.5,
+      "dist_to_land_km": 628
+    }
+  },
+  "variograms": {
+    "coastal": {
+      "OK": {
+        "model": "Exp",
+        "nugget": 0,
+        "partial_sill": 45.4081,
+        "range_log10_depth": 1
+      },
+      "UK_salinity": {
+        "model": "Exp",
+        "nugget": 0,
+        "partial_sill": 9.5694,
+        "range_log10_depth": 1
+      }
+    },
+    "ocean": {
+      "OK": {
+        "model": "Exp",
+        "nugget": 0,
+        "partial_sill": 102.744,
+        "range_log10_depth": 1
+      },
+      "UK_salinity": {
+        "model": "Exp",
+        "nugget": 0,
+        "partial_sill": 52.3759,
+        "range_log10_depth": 1
+      }
+    }
+  },
+  "metrics_test_levels": [
+    {
+      "profile": "coastal",
+      "method": "linear",
+      "rmse": 0.7985,
+      "bias": -0.3425,
+      "max_abs": 1.3563,
+      "depth_max": 29.4447,
+      "vs_linear_pct": 0,
+      "_row": "coastal.1"
+    },
+    {
+      "profile": "coastal",
+      "method": "OK",
+      "rmse": 2.9593,
+      "bias": -2.4777,
+      "max_abs": 4.1153,
+      "depth_max": 11.405,
+      "vs_linear_pct": -270.6005,
+      "_row": "coastal.2"
+    },
+    {
+      "profile": "coastal",
+      "method": "UK_salinity",
+      "rmse": 1.4116,
+      "bias": -1.1797,
+      "max_abs": 2.1542,
+      "depth_max": 15.8101,
+      "vs_linear_pct": -76.7799,
+      "_row": "coastal.3"
+    },
+    {
+      "profile": "ocean",
+      "method": "linear",
+      "rmse": 1.3275,
+      "bias": 0.3936,
+      "max_abs": 2.6937,
+      "depth_max": 541.0889,
+      "vs_linear_pct": 0,
+      "_row": "ocean.1"
+    },
+    {
+      "profile": "ocean",
+      "method": "OK",
+      "rmse": 3.0894,
+      "bias": -1.8468,
+      "max_abs": 5.1354,
+      "depth_max": 11.405,
+      "vs_linear_pct": -132.7264,
+      "_row": "ocean.2"
+    },
+    {
+      "profile": "ocean",
+      "method": "UK_salinity",
+      "rmse": 1.7286,
+      "bias": 0.9644,
+      "max_abs": 2.9577,
+      "depth_max": 13.4671,
+      "vs_linear_pct": -30.2186,
+      "_row": "ocean.3"
+    }
+  ]
+}

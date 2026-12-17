@@ -1,0 +1,65 @@
+{
+  "year": 1997,
+  "depth_m": 0.49,
+  "n_points": 108,
+  "n_cells": 4004,
+  "validation": {
+    "design": "cross of two bands (east-west and north-south)",
+    "band_km": 100,
+    "holdout": true,
+    "centre_lonlat": [-81.5, 3.3],
+    "n_train": 82,
+    "n_heldout": 26,
+    "n_test_cells": 1274
+  },
+  "sampling": "systematic regular grid, 1 of every 6 GLORYS cells (0.50 deg)",
+  "idw": {
+    "power": 2,
+    "neighbours": "all training points"
+  },
+  "ok": {
+    "model": "Gau",
+    "nugget": 0.0047,
+    "partial_sill": 0.5219,
+    "range_km": 662.7,
+    "effective_range_km": 1147.9,
+    "neighbours": "all training points",
+    "candidates_sse": {
+      "Sph": 0,
+      "Exp": 0,
+      "Gau": 1.93e-07
+    }
+  },
+  "error_test_cross": [
+    {
+      "rmse": 0.1442,
+      "mae": 0.0828,
+      "bias": -0.0152,
+      "r2": 0.6821,
+      "_row": "IDW"
+    },
+    {
+      "rmse": 0.0877,
+      "mae": 0.0514,
+      "bias": -0.0238,
+      "r2": 0.8823,
+      "_row": "OK"
+    }
+  ],
+  "error_whole_map": [
+    {
+      "rmse": 0.1114,
+      "mae": 0.0628,
+      "bias": 0.003,
+      "r2": 0.8361,
+      "_row": "IDW"
+    },
+    {
+      "rmse": 0.0783,
+      "mae": 0.046,
+      "bias": -0.006,
+      "r2": 0.9192,
+      "_row": "OK"
+    }
+  ]
+}
